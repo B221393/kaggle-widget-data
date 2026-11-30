@@ -35,10 +35,15 @@
           "date": "2026-11-23T09:50+09:00",
           "rank": 477,
           "score": 0.498
+        },
+        {
+          "date": "2026-11-30T09:51+09:00",
+          "rank": 1411,
+          "score": 0.505
         }
       ],
       "slug": "enveda-CASMI26-molecule-id-mass-spectra",
-      "teams_latest": 5806,
+      "teams_latest": 6314,
       "visible": true
     },
     {
@@ -91,10 +96,15 @@
           "date": "2026-11-23T09:50+09:00",
           "rank": 301,
           "score": 33.17023
+        },
+        {
+          "date": "2026-11-30T09:51+09:00",
+          "rank": 347,
+          "score": 33.28871
         }
       ],
       "slug": "google-verifiable-quantum-circuit-compilation",
-      "teams_latest": 3597,
+      "teams_latest": 3941,
       "visible": true
     },
     {
@@ -132,10 +142,15 @@
           "date": "2026-11-23T09:50+09:00",
           "rank": 3706,
           "score": 0.594
+        },
+        {
+          "date": "2026-11-30T09:51+09:00",
+          "rank": 4160,
+          "score": 0.594
         }
       ],
       "slug": "name-that-llm",
-      "teams_latest": 6774,
+      "teams_latest": 7445,
       "visible": true
     },
     {
@@ -158,10 +173,15 @@
           "date": "2026-11-23T09:50+09:00",
           "rank": 2765,
           "score": 0.17
+        },
+        {
+          "date": "2026-11-30T09:51+09:00",
+          "rank": 2303,
+          "score": 0.17
         }
       ],
       "slug": "gemma-4-developer-agent",
-      "teams_latest": 6489,
+      "teams_latest": 7083,
       "visible": true
     },
     {
