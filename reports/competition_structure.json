@@ -30,10 +30,10 @@
       "id": "03_name-that-llm",
       "name": "Name That LLM",
       "participation_snapshot": {
-        "as_of_utc": "2026-11-30T00:51:07Z",
+        "as_of_utc": "2026-12-07T00:48:12Z",
         "entered": true,
-        "user_rank": 4160,
-        "team_count": 7445,
+        "user_rank": 4761,
+        "team_count": 8394,
         "deadline_utc": "2027-01-14T23:59:00.817Z",
         "state": "open"
       }
@@ -126,10 +126,10 @@
       "id": "10_enveda-casmi26-molecule-id-mass-spectra",
       "name": "Enveda CASMI 2026",
       "participation_snapshot": {
-        "as_of_utc": "2026-11-30T00:51:07Z",
+        "as_of_utc": "2026-12-07T00:48:12Z",
         "entered": true,
-        "user_rank": 1411,
-        "team_count": 6314,
+        "user_rank": 1956,
+        "team_count": 7019,
         "deadline_utc": "2026-12-14T23:59:00Z",
         "state": "open"
       }
@@ -150,10 +150,10 @@
       "id": "11_google-verifiable-quantum-circuit-compilation",
       "name": "Google Verifiable Quantum Circuit Compilation",
       "participation_snapshot": {
-        "as_of_utc": "2026-11-30T00:51:07Z",
+        "as_of_utc": "2026-12-07T00:48:12Z",
         "entered": true,
-        "user_rank": 347,
-        "team_count": 3941,
+        "user_rank": 405,
+        "team_count": 4339,
         "deadline_utc": "2027-01-20T23:59:00Z",
         "state": "open_no_rank_returned"
       }
